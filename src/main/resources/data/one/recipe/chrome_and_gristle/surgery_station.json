@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "O": "minecraft:observer",
+    "R": "minecraft:redstone",
+    "S": "minecraft:smooth_stone"
+  },
+  "pattern": [
+    "IOI",
+    "IRI",
+    "SSS"
+  ],
+  "result": {
+    "id": "one:chrome_and_gristle/surgery_station"
+  }
+}

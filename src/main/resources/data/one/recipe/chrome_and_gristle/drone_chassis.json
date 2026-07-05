@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "B": "one:chrome_and_gristle/drone_blueprint",
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone",
+    "W": "one:chrome_and_gristle/warden_core"
+  },
+  "pattern": [
+    "BCI",
+    "RWR",
+    "ICI"
+  ],
+  "result": {
+    "id": "one:chrome_and_gristle/drone_chassis"
+  }
+}

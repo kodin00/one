@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "one:block/chrome_and_gristle/flesh_tendril"
+  }
+}

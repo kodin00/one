@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "one:chrome_and_gristle/raw_biomass"
+    },
+    "title": {
+      "translate": "advancement.one.chrome_and_gristle.root.title"
+    },
+    "description": {
+      "translate": "advancement.one.chrome_and_gristle.root.description"
+    },
+    "frame": "task",
+    "background": "minecraft:gui/advancements/backgrounds/adventure",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "entered_biomass": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "one:chrome_and_gristle/biomass"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

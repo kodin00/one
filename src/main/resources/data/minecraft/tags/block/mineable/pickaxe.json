@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "one:chrome_and_gristle/surgery_station",
+    "one:chrome_and_gristle/vein_block",
+    "one:chrome_and_gristle/bone_spire_block"
+  ]
+}

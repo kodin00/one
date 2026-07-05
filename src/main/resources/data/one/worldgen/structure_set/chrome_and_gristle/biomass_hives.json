@@ -1,0 +1,16 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "frequency": 0.6,
+    "frequency_reduction_method": "default",
+    "salt": 16477871,
+    "separation": 12,
+    "spacing": 40
+  },
+  "structures": [
+    {
+      "structure": "one:chrome_and_gristle/biomass_hive",
+      "weight": 1
+    }
+  ]
+}

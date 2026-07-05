@@ -1,0 +1,29 @@
+{
+  "parent": "one:chrome_and_gristle/root",
+  "display": {
+    "icon": {
+      "id": "one:chrome_and_gristle/drone_chassis"
+    },
+    "title": {
+      "translate": "advancement.one.chrome_and_gristle.deploy_drone.title"
+    },
+    "description": {
+      "translate": "advancement.one.chrome_and_gristle.deploy_drone.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_chassis": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "one:chrome_and_gristle/drone_chassis"
+          }
+        ]
+      }
+    }
+  }
+}

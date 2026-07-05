@@ -1,0 +1,33 @@
+{
+  "parent": "one:chrome_and_gristle/first_graft",
+  "display": {
+    "icon": {
+      "id": "one:chrome_and_gristle/warden_core"
+    },
+    "title": {
+      "translate": "advancement.one.chrome_and_gristle.slay_warden.title"
+    },
+    "description": {
+      "translate": "advancement.one.chrome_and_gristle.slay_warden.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "killed_warden": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:entity_type": "one:chrome_and_gristle/flesh_warden"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

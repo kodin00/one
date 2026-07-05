@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "one:item/chrome_and_gristle/flesh_warden_spawn_egg"
+  }
+}

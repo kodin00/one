@@ -1,0 +1,29 @@
+{
+  "parent": "one:chrome_and_gristle/root",
+  "display": {
+    "icon": {
+      "id": "one:chrome_and_gristle/optic_lens"
+    },
+    "title": {
+      "translate": "advancement.one.chrome_and_gristle.first_graft.title"
+    },
+    "description": {
+      "translate": "advancement.one.chrome_and_gristle.first_graft.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_implant": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#one:chrome_and_gristle/implants"
+          }
+        ]
+      }
+    }
+  }
+}

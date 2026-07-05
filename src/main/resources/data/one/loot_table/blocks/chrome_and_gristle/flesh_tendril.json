@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "one:chrome_and_gristle/flesh_tendril"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "one:chrome_and_gristle/blocks/flesh_tendril"
+}

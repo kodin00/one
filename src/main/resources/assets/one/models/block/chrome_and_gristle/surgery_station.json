@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "one:block/chrome_and_gristle/surgery_station_bottom",
+    "up": "one:block/chrome_and_gristle/surgery_station_top",
+    "north": "one:block/chrome_and_gristle/surgery_station_front",
+    "south": "one:block/chrome_and_gristle/surgery_station_side",
+    "west": "one:block/chrome_and_gristle/surgery_station_side",
+    "east": "one:block/chrome_and_gristle/surgery_station_side",
+    "particle": "one:block/chrome_and_gristle/surgery_station_side"
+  }
+}

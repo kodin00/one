@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "one:chrome_and_gristle/warden_core"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "one:chrome_and_gristle/implant_blueprint",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "one:chrome_and_gristle/drone_blueprint",
+          "weight": 1
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "one:chrome_and_gristle/entities/flesh_warden"
+}

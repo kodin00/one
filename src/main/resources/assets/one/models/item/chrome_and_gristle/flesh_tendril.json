@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "one:block/chrome_and_gristle/flesh_tendril"
+  }
+}

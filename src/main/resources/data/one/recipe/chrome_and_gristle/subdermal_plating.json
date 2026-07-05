@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": "one:chrome_and_gristle/bone_spire_block",
+    "P": "one:chrome_and_gristle/implant_blueprint",
+    "I": "minecraft:iron_ingot",
+    "R": "one:chrome_and_gristle/raw_biomass"
+  },
+  "pattern": [
+    "IPI",
+    "IRI",
+    "IBI"
+  ],
+  "result": {
+    "id": "one:chrome_and_gristle/subdermal_plating"
+  }
+}
